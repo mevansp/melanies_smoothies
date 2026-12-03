@@ -2,7 +2,6 @@
 import streamlit as st
 import requests  
 from snowflake.snowpark.functions import col
-st.write("Secret sections found:", list(st.secrets.keys()))
 
 # Write directly to the app
 st.title(f"Customize Your Smoothie :cup_with_straw:")
